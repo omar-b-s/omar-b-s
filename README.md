@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **Java**
 
-- 📫 How to reach me **omarbsaleh@yahoo.com**
+- 📫 How to reach me **osaleh@umass.edu**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
